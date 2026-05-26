@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "security-headers-checker"
+version = "0.1.0"
+description = "This tool will be used to check website security headers from a list inside an excel file"
+authors = ["Abraao Veloso Pereira <abpereira@stefanini.com>","Danilo Carandina Gansauskas <dcgansauskas@latam.stefanini.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+requests = "^2.32.3"
+beautifulsoup4 = "^4.12.3"
+pandas = "^2.2.3"
+selenium = "^4.25.0"
+chromedriver-autoinstaller = "^0.6.4"
+openpyxl = "^3.1.5"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
